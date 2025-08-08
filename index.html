@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Cole McDuffie Portfolio</title>
+  <style>
+    /* Outdoorsy color palette */
+    :root {
+      --dark-green: #2c5f2d;
+      --light-green: #97bc62;
+      --brown: #6b4226;
+      --beige: #f4f1de;
+      --accent: #e07a5f;
+      --text-dark: #333;
+      --text-light: #fff;
+    }
+
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background: var(--beige);
+      color: var(--text-dark);
+      line-height: 1.6;
+    }
+
+    header {
+      background-color: var(--dark-green);
+      padding: 1rem 2rem;
+      color: var(--text-light);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+    }
+
+    header h1 {
+      margin: 0;
+      font-size: 1.5rem;
+      font-weight: bold;
+    }
+
+    nav a {
+      color: var(--text-light);
+      text-decoration: none;
+      margin-left: 1.5rem;
+      font-weight: 600;
+      transition: color 0.3s ease;
+    }
+
+    nav a:hover {
+      color: var(--accent);
+    }
+
+    section {
+      padding: 4rem 2rem;
+      max-width: 900px;
+      margin: auto;
+    }
+
+    /* Home Section */
+    #home {
+      background: url('https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=900&q=80') no-repeat center center/cover;
+      color: var(--beige);
+      text-align: center;
+      padding: 8rem 2rem;
+      border-radius: 12px;
+      box-shadow: 0 0 15px rgba(44, 95, 45, 0.7);
+    }
+
+    #home h2 {
+      font-size: 3rem;
+      margin-bottom: 1rem;
+      text-shadow: 2px 2px 5px rgba(0,0,0,0.6);
+    }
+
+    #home p {
+      font-size: 1.3rem;
+      max-width: 600px;
+      margin: auto;
+      text-shadow: 1px 1px 4px rgba(0,0,0,0.5);
+    }
+
+    /* Portfolio */
+    #portfolio {
+      background-color: var(--light-green);
+      color: var(--dark-green);
+      border-radius: 12px;
+    }
+
+    #portfolio h2 {
+      text-align: center;
+      margin-bottom: 2rem;
+    }
+
+    .gallery {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 1.5rem;
+    }
+
+    .gallery-item {
+      background: var(--beige);
+      padding: 1rem;
+      border-radius: 8px;
+      box-shadow: 0 0 8px rgba(107, 66, 38, 0.4);
+      text-align: center;
+    }
+
+    .gallery-item img {
+      max-width: 100%;
+      border-radius: 6px;
+      height: 140px;
+      object-fit: cover;
+      margin-bottom: 0.5rem;
+    }
+
+    /* About */
+    #about {
+      margin-top: 3rem;
+      padding: 2rem;
+      border-radius: 12px;
+      background: var(--beige);
+      box-shadow: 0 0 10px rgba(44, 95, 45, 0.3);
+    }
+
+    #about h2 {
+      text-align: center;
+      color: var(--dark-green);
+      margin-bottom: 1rem;
+    }
+
+    #about p {
+      max-width: 700px;
+      margin: auto;
+      font-size: 1.1rem;
+    }
+
+    /* Contact */
+    #contact {
+      background-color: var(--brown);
+      color: var(--beige);
+      padding: 2rem;
+      border-radius: 12px;
+      max-width: 500px;
+      margin: 3rem auto;
+      box-shadow: 0 0 12px rgba(224, 122, 95, 0.7);
+    }
+
+    #contact h2 {
+      text-align: center;
+      margin-bottom: 1rem;
+    }
+
+    form {
+      display: flex;
+      flex-direction: column;
+    }
+
+    label {
+      margin-bottom: 0.5rem;
+      font-weight: 600;
+    }
+
+    input, textarea {
+      padding: 0.5rem;
+      margin-bottom: 1rem;
+      border: none;
+      border-radius: 6px;
+      font-size: 1rem;
+    }
+
+    input[type="submit"] {
+      background-color: var(--accent);
+      color: var(--beige);
+      font-weight: bold;
+      cursor: pointer;
+      transition: background-color 0.3s ease;
+      border: none;
+    }
+
+    input[type="submit"]:hover {
+      background-color: #c85a44;
+    }
+
+    /* Footer */
+    footer {
+      text-align: center;
+      padding: 1rem 2rem;
+      background-color: var(--dark-green);
+      color: var(--beige);
+      margin-top: 3rem;
+      font-size: 0.9rem;
+    }
+
+    /* Responsive nav menu */
+    @media(max-width: 600px) {
+      nav a {
+        margin-left: 0.8rem;
+        font-size: 0.9rem;
+      }
+
+      #home h2 {
+        font-size: 2rem;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Cole McDuffie</h1>
+    <nav>
+      <a href="#home">Home</a>
+      <a href="#portfolio">Portfolio</a>
+      <a href="#about">About Me</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <section id="home">
+    <h2>Welcome to My Portfolio</h2>
+    <p>Hi, I'm Cole McDuffie — digital creator, handyman, and craftsman. Explore my work, skills, and projects here.</p>
+  </section>
+
+  <section id="portfolio">
+    <h2>Portfolio</h2>
+    <div class="gallery">
+      <div class="gallery-item">
+        <img src="https://via.placeholder.com/300x140?text=AI+Image+1" alt="AI generated image placeholder 1" />
+        <p>AI Image 1</p>
+      </div>
+      <div class="gallery-item">
+        <img src="https://via.placeholder.com/300x140?text=Logo+Design+1" alt="Logo design placeholder 1" />
+        <p>Logo Design 1</p>
+      </div>
+      <div class="gallery-item">
+        <img src="https://via.placeholder.com/300x140?text=Business+Card+1" alt="Business card placeholder 1" />
+        <p>Business Card 1</p>
+      </div>
+      <div class="gallery-item">
+        <img src="https://via.placeholder.com/300x140?text=3D+Logo+McDuffie+Construction" alt="3D logo McDuffie Construction placeholder" />
+        <p>3D Logo - McDuffie Construction</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="about">
+    <h2>About Me</h2>
+    <p>
+      I'm Cole McDuffie, a skilled handyman and digital creator with experience in cabinetry, construction, and graphic design. I specialize in AI image creation, logo design, and digital art with a passion for craftsmanship and problem solving. Based in Georgia, I enjoy blending outdoors-inspired themes with modern design.
+    </p>
+  </section>
+
+  <section id="contact">
+    <h2>Contact Me</h2>
+    <form onsubmit="alert('Thank you for reaching out! I will get back to you soon.'); return false;">
+      <label for="name">Name</label>
+      <input type="text" id="name" name="name" required placeholder="Your Name" />
+
+      <label for="email">Email</label>
+      <input type="email" id="email" name="email" required placeholder="you@example.com" />
+
+      <label for="message">Message</label>
+      <textarea id="message" name="message" rows="5" required placeholder="Your message here..."></textarea>
+
+      <input type="submit" value="Send Message" />
+    </form>
+  </section>
+
+  <footer>
+    &copy; 2025 Cole McDuffie. All rights reserved.
+  </footer>
+
+</body>
+</html>
